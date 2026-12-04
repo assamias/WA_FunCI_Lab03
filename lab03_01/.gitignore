@@ -1,0 +1,15 @@
+# Dependências do Node.js
+node_modules/
+
+# Relatórios de cobertura de testes (Jest / Codecov)
+coverage/
+
+# Arquivos de build e logs
+dist/
+build/
+*.log
+
+# Variáveis de ambiente e arquivos do sistema
+.env
+.DS_Store
+Thumbs.db
